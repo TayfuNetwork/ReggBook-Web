@@ -1150,7 +1150,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@700;800&display=swap" rel="stylesheet">
 <style>
 /* ReggBook anasayfa yenileme katmani: mevcut CSS'in ardindan yuklenir. */
-h1,h2,h3,.hero-wordmark,.rb-brand span,.book-appt-btn,.rb-nav-cta{font-family:'Plus Jakarta Sans','Inter',-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-serif}
+h1,h2,h3,.hero-wordmark,.rb-brand span,.book-appt-btn{font-family:'Plus Jakarta Sans','Inter',-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-serif}
 :focus-visible{outline:3px solid rgba(109,91,234,.55);outline-offset:3px}
 html{scroll-behavior:smooth}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
@@ -1159,9 +1159,6 @@ html{scroll-behavior:smooth}
 .rb-brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--brand-900)}
 .rb-brand img{width:36px;height:36px;border-radius:10px;display:block}
 .rb-brand span{font-size:19px;font-weight:800;letter-spacing:-.01em}
-.rb-nav-cta{display:inline-flex;align-items:center;gap:8px;text-decoration:none;font-size:14px;font-weight:700;color:var(--brand-700);background:#fff;border:1.5px solid rgba(76,63,191,.32);border-radius:999px;padding:9px 18px;box-shadow:var(--shadow-sm);transition:border-color .15s,transform .15s}
-.rb-nav-cta:hover{border-color:var(--brand-600);transform:translateY(-1px)}
-.rb-nav-cta svg{width:17px;height:17px;flex-shrink:0}
 body .rb-top-right{top:13px}
 body .rb-top-right .rb-login-btn{font-size:14px;padding:11px 22px;box-shadow:0 10px 26px rgba(76,63,191,.38)}
 
@@ -1209,8 +1206,6 @@ h1{text-align:left;font-size:clamp(30px,3.9vw,50px);line-height:1.1;letter-spaci
 @media (max-width:520px){
   .rb-header{padding-right:200px}
   .rb-brand span{display:none}
-  .rb-nav-cta{padding:8px 14px;font-size:13px}
-  .rb-nav-cta svg{display:none}
   body .rb-top-right{top:11px}
   body .rb-top-right .rb-login-btn{font-size:12.5px;padding:9px 14px}
   .book-appt-btn{display:block;text-align:center;width:100%}
@@ -1222,7 +1217,6 @@ h1{text-align:left;font-size:clamp(30px,3.9vw,50px);line-height:1.1;letter-spaci
 <body>
   <nav class="rb-header" aria-label="ReggBook">
     <a class="rb-brand" href="/"><img src="logoo.png" alt="ReggBook" width="36" height="36"><span>ReggBook</span></a>
-    <a class="rb-nav-cta" href="/authappt/"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></svg><span data-tr="Randevu Al" data-en="Book an Appointment">Randevu Al</span></a>
   </nav>
   <main class="card">
     <header class="hero">
