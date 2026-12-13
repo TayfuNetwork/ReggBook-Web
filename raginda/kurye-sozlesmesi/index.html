@@ -1,0 +1,619 @@
+
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Serbest Kurye Sözleşmesi | RaGinda</title>
+
+  <meta name="description" content="RaGinda serbest kurye sorumlulukları, çalışma kuralları, teslimat yükümlülükleri ve kredi sistemi.">
+  <meta name="theme-color" content="#0f172a">
+
+  <style>
+    :root {
+      --background: #f5f7fa;
+      --surface: #ffffff;
+      --primary: #0f172a;
+      --accent: #2563eb;
+      --text: #334155;
+      --muted: #64748b;
+      --border: #e2e8f0;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      scroll-padding-top: 24px;
+    }
+
+    body {
+      margin: 0;
+      background: var(--background);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont,
+        "Segoe UI", Roboto, Arial, sans-serif;
+      font-size: 15px;
+      line-height: 1.8;
+    }
+
+    a {
+      color: var(--accent);
+      text-decoration: none;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+
+    .container {
+      width: min(1100px, calc(100% - 40px));
+      margin: 0 auto;
+    }
+
+    /* Üst navigasyon */
+
+    .topbar {
+      background: var(--primary);
+      color: #ffffff;
+      padding: 18px 0;
+    }
+
+    .topbar-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 16px;
+    }
+
+    .brand {
+      font-size: 18px;
+      font-weight: 700;
+      color: #ffffff;
+    }
+
+    .brand span {
+      color: #94a3b8;
+      font-size: 13px;
+      font-weight: 400;
+    }
+
+    nav {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px 16px;
+    }
+
+    nav a {
+      color: #cbd5e1;
+      font-size: 13px;
+    }
+
+    nav a.active {
+      color: #ffffff;
+      font-weight: 700;
+    }
+
+    /* Sayfa başlığı */
+
+    .hero {
+      padding: 48px 0 32px;
+    }
+
+    .eyebrow {
+      color: var(--accent);
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 1px;
+      text-transform: uppercase;
+    }
+
+    h1 {
+      color: var(--primary);
+      font-size: clamp(26px, 4vw, 38px);
+      line-height: 1.3;
+      margin: 12px 0 16px;
+    }
+
+    .description {
+      color: var(--muted);
+      max-width: 780px;
+      margin: 0 0 18px;
+    }
+
+    .updated {
+      display: inline-block;
+      padding: 5px 12px;
+      background: #e2e8f0;
+      border-radius: 6px;
+      color: var(--muted);
+      font-size: 12px;
+    }
+
+    /* İçerik düzeni */
+
+    .layout {
+      display: grid;
+      grid-template-columns: 270px minmax(0, 1fr);
+      align-items: start;
+      gap: 24px;
+      padding-bottom: 48px;
+    }
+
+    .toc {
+      position: sticky;
+      top: 24px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 18px;
+    }
+
+    .toc a {
+      display: block;
+      color: var(--text);
+      font-size: 13px;
+      padding: 10px 0;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .toc a:last-child {
+      border-bottom: none;
+    }
+
+    .toc a:hover {
+      color: var(--accent);
+    }
+
+    .article {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 32px;
+    }
+
+    section {
+      padding-bottom: 26px;
+      margin-bottom: 26px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    section:last-of-type {
+      border-bottom: none;
+      margin-bottom: 0;
+    }
+
+    .article-number {
+      color: var(--accent);
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 1.5px;
+    }
+
+    h2 {
+      color: var(--primary);
+      font-size: 22px;
+      line-height: 1.4;
+      margin: 6px 0 16px;
+    }
+
+    ul {
+      margin: 12px 0;
+      padding-left: 22px;
+    }
+
+    li {
+      margin-bottom: 12px;
+      padding-left: 3px;
+    }
+
+    li::marker {
+      color: var(--accent);
+    }
+
+    p {
+      margin: 12px 0;
+    }
+
+    .contact {
+      background: var(--background);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 16px 20px;
+      font-size: 14px;
+    }
+
+    /* Alt navigasyon */
+
+    footer {
+      border-top: 1px solid var(--border);
+      padding: 24px 0 32px;
+      color: var(--muted);
+      font-size: 13px;
+    }
+
+    .footer-links {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 8px 14px;
+    }
+
+    .footer-links a {
+      color: var(--muted);
+    }
+
+    /* Mobil uyumluluk */
+
+    @media (max-width: 760px) {
+      .container {
+        width: calc(100% - 28px);
+      }
+
+      .layout {
+        grid-template-columns: 1fr;
+        gap: 16px;
+      }
+
+      .toc {
+        position: static;
+      }
+
+      .article {
+        padding: 22px 18px;
+      }
+
+      .hero {
+        padding: 30px 0 24px;
+      }
+
+      h2 {
+        font-size: 20px;
+      }
+
+      nav {
+        gap: 6px 12px;
+      }
+
+      nav a {
+        font-size: 12px;
+      }
+    }
+
+    @media print {
+      .topbar, .toc, footer {
+        display: none;
+      }
+
+      body {
+        background: #ffffff;
+      }
+
+      .layout {
+        display: block;
+      }
+
+      .article {
+        border: none;
+        padding: 0;
+      }
+
+      section {
+        break-inside: avoid;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <header class="topbar">
+    <div class="container topbar-inner">
+
+      <div class="brand">
+        RaGinda <span>/ Yasal Bilgiler</span>
+      </div>
+
+      <nav aria-label="Yasal sayfalar">
+        <a href="../gizlilik-politikasi/">Gizlilik</a>
+        <a href="../isletme-sozlesmesi/">İşletme sözleşmesi</a>
+        <a href="../musteri-kullanim-kosullari/">Müşteri koşulları</a>
+        <a href="../kurye-sozlesmesi/" class="active" aria-current="page">Kurye sözleşmesi</a>
+        <a href="../yasal-yukumlulukler/">Yasal yükümlülükler</a>
+        <a href="../kvkk-aydinlatma/">KVKK</a>
+        <a href="../hesap-silme/">Hesap silme</a>
+      </nav>
+
+    </div>
+  </header>
+
+  <main class="container">
+
+    <div class="hero">
+
+      <div class="eyebrow">
+        RaGinda · Yasal Bilgilendirme
+      </div>
+
+      <h1>
+        Serbest Kurye Sorumlulukları ve Çalışma Kuralları
+      </h1>
+
+      <p class="description">
+        RaGinda üzerinden hizmet veren serbest kuryelerin
+        çalışma kuralları, teslimat yükümlülükleri,
+        mali sorumlulukları ve kredi sistemi.
+      </p>
+
+      <span class="updated">
+        Güncelleme: 14 Aralık 2026 · Sürüm 1.0
+      </span>
+
+    </div>
+
+    <div class="layout">
+
+      <aside class="toc" aria-label="İçindekiler">
+
+        <a href="#madde-01">
+          01 · Aktiflik ve talep sorumluluğu
+        </a>
+
+        <a href="#madde-02">
+          02 · Sipariş kabulü ve teslimat sorumluluğu
+        </a>
+
+        <a href="#madde-03">
+          03 · Mali sorumluluklar
+        </a>
+
+        <a href="#madde-04">
+          04 · RaGinda kredi sistemi
+        </a>
+
+        <a href="#madde-05">
+          05 · RaGinda'nın sorumluluk sınırları
+        </a>
+
+        <a href="#madde-06">
+          06 · Kural ihlalleri ve yaptırımlar
+        </a>
+
+      </aside>
+
+      <article class="article">
+
+        <!-- MADDE 01 -->
+
+        <section id="madde-01">
+
+          <div class="article-number">MADDE 01</div>
+
+          <h2>Aktiflik ve talep sorumluluğu</h2>
+
+          <ul>
+            <li>
+              Kurye, yalnızca hizmet vermeye hazır olduğu
+              süre boyunca aktif durumda bulunmalıdır.
+            </li>
+
+            <li>
+              Aktif durumda bulunan kuryenin 5 dakika
+              içerisinde kendisine iletilen 3 kurye
+              talebini kabul etmemesi, yaptırım
+              uygulanmasına neden olabilir.
+            </li>
+
+            <li>
+              Kurye, aktif durumda bulunduğu süre boyunca
+              uygulama bildirimlerini açık tutmakla
+              yükümlüdür.
+            </li>
+          </ul>
+
+        </section>
+
+        <!-- MADDE 02 -->
+
+        <section id="madde-02">
+
+          <div class="article-number">MADDE 02</div>
+
+          <h2>Sipariş kabulü ve teslimat sorumluluğu</h2>
+
+          <ul>
+            <li>
+              Kurye, kabul ettiği sipariş için en geç
+              10 dakika içerisinde ilgili işletmeye
+              ulaşmakla yükümlüdür.
+            </li>
+
+            <li>
+              Kurye, işletmeden teslim aldığı siparişi
+              geçerli bir mazereti bulunmadığı takdirde
+              en geç 15 dakika içerisinde müşteriye
+              teslim etmekle yükümlüdür.
+            </li>
+
+            <li>
+              Kurye, kabul ettiği sipariş kapsamında
+              işletme ile mutabık kalınan hizmet
+              şartlarına uymakla yükümlüdür.
+            </li>
+
+            <li>
+              İşletme siparişi “Teslim edildi” veya
+              müşteri “Teslim aldım” olarak
+              işaretlediğinde kurye görevi tamamlanır.
+              Kuryenin “Hizmet verebilirim” ayarı açıksa
+              kurye yeniden müsait olur.
+            </li>
+
+            <li>
+              Mevcut siparişi sonuçlandırılmadan kurye
+              yeniden aktif duruma geçemez ve yeni
+              sipariş kabul edemez.
+            </li>
+          </ul>
+
+        </section>
+
+        <!-- MADDE 03 -->
+
+        <section id="madde-03">
+
+          <div class="article-number">MADDE 03</div>
+
+          <h2>Mali sorumluluklar</h2>
+
+          <ul>
+            <li>
+              Kurye, müşteriden tahsil ettiği sipariş
+              bedelinin tamamını ilgili işletmeye
+              teslim etmekle yükümlüdür.
+            </li>
+
+            <li>
+              Sipariş bedeli ile kurye hizmet bedeli
+              birbirinden bağımsız mali yükümlülüklerdir.
+            </li>
+
+            <li>
+              Kurye ve işletme, karşılıklı mutabakat
+              sağlamak koşuluyla ödeme ve mahsuplaşma
+              yöntemlerini serbestçe belirleyebilir.
+            </li>
+
+            <li>
+              Sipariş bedelinin müşteri ile işletme
+              arasındaki aktarımında mutabakat dışı bir
+              aksaklık yaşanması durumunda ilgili hesap
+              inceleme süresince askıya alınabilir.
+            </li>
+
+            <li>
+              Kurye, kabul ettiği hizmet bedeline ve
+              taraflar arasında mutabık kalınan ödeme
+              şartlarına uymakla yükümlüdür.
+            </li>
+          </ul>
+
+        </section>
+
+        <!-- MADDE 04 -->
+
+        <section id="madde-04">
+
+          <div class="article-number">MADDE 04</div>
+
+          <h2>RaGinda kredi sistemi</h2>
+
+          <ul>
+            <li>
+              Kurye, yeni bir siparişe başvurabilmek
+              için en az 10 krediye sahip olmalıdır.
+            </li>
+
+            <li>
+              Sipariş teslim edildiğinde 10 kredi
+              bakiyeden düşülür.
+            </li>
+
+            <li>
+              RaGinda tarafından tahsil edilen kredi
+              bazlı platform hizmet bedeli, sipariş
+              bedelinden ve kurye hizmet bedelinden
+              bağımsızdır.
+            </li>
+          </ul>
+
+        </section>
+
+        <!-- MADDE 05 -->
+
+        <section id="madde-05">
+
+          <div class="article-number">MADDE 05</div>
+
+          <h2>RaGinda'nın sorumluluk sınırları</h2>
+
+          <ul>
+            <li>
+              RaGinda, işletmeler ile serbest kuryeleri
+              buluşturan dijital bir platformdur.
+            </li>
+
+            <li>
+              RaGinda, taraflar arasındaki mali
+              anlaşmalara ve karşılıklı mutabakatla
+              belirlenen ödeme yöntemlerine müdahale
+              etmez.
+            </li>
+
+            <li>
+              RaGinda, taraflar arasındaki ödemelerin
+              ve maddi beklentilerin garantörü değildir.
+            </li>
+
+            <li>
+              RaGinda'nın kanundan doğan yükümlülükleri
+              saklıdır.
+            </li>
+          </ul>
+
+        </section>
+
+        <!-- MADDE 06 -->
+
+        <section id="madde-06">
+
+          <div class="article-number">MADDE 06</div>
+
+          <h2>Kural ihlalleri ve yaptırımlar</h2>
+
+          <p>
+            Kuralların veya kullanım sözleşmesindeki
+            şartların ihlal edilmesi durumunda,
+            ihlalin niteliğine ve tekrarına göre kurye
+            hesabı pasif duruma getirilebilir, geçici
+            olarak askıya alınabilir veya kalıcı
+            olarak kapatılabilir.
+          </p>
+
+        </section>
+
+        <div class="contact">
+          Sorularınız ve hak talepleriniz için:
+          <a href="mailto:info@reggbook.com">
+            info@reggbook.com
+          </a>
+        </div>
+
+      </article>
+
+    </div>
+
+  </main>
+
+  <footer>
+    <div class="container footer-links">
+
+      <span>© 2026 RaGinda</span>
+
+      <a href="../gizlilik-politikasi/">Gizlilik</a>
+      <a href="../isletme-sozlesmesi/">İşletme sözleşmesi</a>
+      <a href="../musteri-kullanim-kosullari/">Müşteri koşulları</a>
+      <a href="../kurye-sozlesmesi/">Kurye sözleşmesi</a>
+      <a href="../yasal-yukumlulukler/">Yasal yükümlülükler</a>
+      <a href="../kvkk-aydinlatma/">KVKK</a>
+      <a href="../hesap-silme/">Hesap silme</a>
+
+    </div>
+  </footer>
+
+</body>
+</html>
