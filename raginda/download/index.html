@@ -1,0 +1,120 @@
+
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#ffffff">
+    <title>RaGinda - Hemen İndir</title>
+
+    <script>
+        const androidUrl =
+            "https://play.google.com/store/apps/details?id=com.tayfunetwork.raginda&hl=tr";
+
+        const iosUrl =
+            "https://apps.apple.com/tr/app/raginda/id6834970603?l=tr";
+
+        const ua = navigator.userAgent || "";
+
+        const isAndroid = /Android/i.test(ua);
+
+        const isIOS =
+            /iPhone|iPad|iPod/i.test(ua) ||
+            (/Macintosh/i.test(ua) && navigator.maxTouchPoints > 1);
+
+        if (isAndroid) {
+            window.location.replace(androidUrl);
+        } else if (isIOS) {
+            window.location.replace(iosUrl);
+        }
+    </script>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background: #f5f5f5;
+            font-family: Arial, sans-serif;
+            color: #222;
+        }
+
+        .container {
+            width: 90%;
+            max-width: 420px;
+            padding: 35px 25px;
+            background: white;
+            border-radius: 24px;
+            text-align: center;
+            box-shadow: 0 10px 40px rgba(0,0,0,.08);
+        }
+
+        h1 {
+            font-size: 42px;
+            margin: 0;
+            color: #e53935;
+        }
+
+        p {
+            color: #666;
+            line-height: 1.6;
+        }
+
+        .button {
+            display: block;
+            padding: 18px;
+            margin-top: 15px;
+            border-radius: 12px;
+            color: white;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        .android {
+            background: #188038;
+        }
+
+        .ios {
+            background: #111;
+        }
+
+        .footer {
+            margin-top: 28px;
+            font-size: 13px;
+            color: #999;
+        }
+    </style>
+</head>
+
+<body>
+    <main class="container">
+        <h1>RaGinda</h1>
+        <h2>Ne İstersin?</h2>
+
+        <p>
+            Borçka'nın yemek siparişi uygulaması!
+            Hemen indir, lezzetleri keşfet.
+        </p>
+
+        <a class="button android"
+           href="https://play.google.com/store/apps/details?id=com.tayfunetwork.raginda&amp;hl=tr">
+            Google Play'den İndir
+        </a>
+
+        <a class="button ios"
+           href="https://apps.apple.com/tr/app/raginda/id6834970603?l=tr">
+            App Store'dan İndir
+        </a>
+
+        <div class="footer">
+            © 2026 RaGinda
+        </div>
+    </main>
+</body>
+</html>
